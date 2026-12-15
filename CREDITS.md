@@ -16,6 +16,8 @@ Each project keeps its own terms. A dependency’s license applies to that depen
 
 Separate project notices are available for [B4](https://github.com/edwin0912-00/b4/blob/main/THIRD-PARTY-NOTICES.md), [Drift Portrait](https://github.com/edwin0912-00/DriftPortrait/blob/main/CREDITS.md), [HapticDeck](https://github.com/edwin0912-00/haptic-deck#credits--license) and [Little helpers](https://github.com/edwin0912-00/little-helpers/blob/main/CREDITS.md).
 
+Terms and third-party notices for [Smart Canvas](https://github.com/edwin0912-00/Smart-Canvas), [Orchid + Prism](https://github.com/edwin0912-00/Orchid-Prism-Studio), [BB plugins](https://github.com/edwin0912-00/bb-plugins), [Prism Status](https://github.com/edwin0912-00/prism-bb) and [Skills and flows](https://github.com/edwin0912-00/skills-and-flows) are maintained in their respective repositories.
+
 ## Wardrobe
 
 The [Wardrobe codebase](https://github.com/edwin0912-00/wardrobe-web2) ships separately. Thanks to Alex Corvi for [heic2any](https://github.com/alexcorvi/heic2any/blob/master/LICENSE.md) and the [fal.ai client team](https://github.com/fal-ai/fal-js). Both use MIT terms. The HEIC converter includes [libheif](https://github.com/strukturag/libheif), which has separate LGPL obligations. The matching embedded build, its source and relinking materials still need verification before repackaging the browser bundle.
